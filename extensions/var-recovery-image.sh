@@ -24,7 +24,7 @@ function extension_prepare_config__add_var_packages() {
 	VAR_PACKAGES+=("evtest")                                          # for touch / input tests
 	VAR_PACKAGES+=("i2c-tools" "spi-tools")                           # for SPI / I2C tests
 	VAR_PACKAGES+=("v4l-utils" "yavta" "libcamera-v4l2")
-	VAR_PACKAGES+=("gstreamer1.0-libcamera")                          # for camera tests
+	VAR_PACKAGES+=("gstreamer1.0-libcamera" "libcamera-tools")        # for camera tests
 	VAR_PACKAGES+=("udhcpd" "hostapd")                                # for WiFI AP tests
 	VAR_PACKAGES+=("swupdate")                                        # swupdate
 	VAR_PACKAGES+=("pv" "zstd")                                       # additional tools
